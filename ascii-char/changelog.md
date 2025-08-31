@@ -1,3 +1,7 @@
+### 1.0.1.1 (2025-08-31)
+
+Support base 4.21 (GHC 9.12)  and hashable 1.5
+
 ### 1.0.1.0 (2023-01-05)
 
 Add `Word8` conversions: `toWord8`, `fromWord8Maybe`, `fromWord8Unsafe`
